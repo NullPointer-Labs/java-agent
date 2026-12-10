@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b3339e5d-5177-47d5-929d-93312f6f86c6" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="java-agent" type="f1a62948:ProjectNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.5530842454554599" />
+      <entry key="MS500" value="3.952128341703114" />
+      <entry key="S2" value="8.039650545083129" />
+      <entry key="S5" value="13.581058343562331" />
+      <entry key="S10" value="20.018598101982317" />
+      <entry key="S30" value="32.042638050332926" />
+      <entry key="S60" value="38.15336866336362" />
+      <entry key="M2" value="42.24526557675951" />
+      <entry key="M5" value="47.06264805894966" />
+      <entry key="M10" value="53.91959121590751" />
+      <entry key="M15" value="60.29821308532423" />
+      <entry key="M30" value="73.96071499296994" />
+      <entry key="H1" value="86.81220352623686" />
+      <entry key="H2" value="95.99186257809652" />
+      <entry key="H4" value="101.57226533002495" />
+      <entry key="D1" value="106.86202403632777" />
+      <entry key="W1" value="107.83567911260256" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="4.430347740200528E-168" />
+      <entry key="S5" value="1.1443928249339016E-67" />
+      <entry key="S10" value="3.382887560847832E-34" />
+      <entry key="S30" value="6.967802854986848E-12" />
+      <entry key="S60" value="2.6396596103954154E-6" />
+      <entry key="M2" value="0.0016247450001893135" />
+      <entry key="M5" value="0.0787171132745452" />
+      <entry key="M10" value="0.35577668742430235" />
+      <entry key="M15" value="0.6898820940496234" />
+      <entry key="M30" value="1.5430277858440309" />
+      <entry key="H1" value="2.442242305073109" />
+      <entry key="H2" value="3.113094303411162" />
+      <entry key="H4" value="3.5254201511785697" />
+      <entry key="D1" value="3.916177577561866" />
+      <entry key="W1" value="3.987903985236922" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.513366757043174" />
+      <entry key="MS500" value="3.9308778640823063" />
+      <entry key="S2" value="8.028459888626122" />
+      <entry key="S5" value="13.57342124364042" />
+      <entry key="S10" value="20.01262915440358" />
+      <entry key="S30" value="32.03829850598746" />
+      <entry key="S60" value="38.150386285277" />
+      <entry key="M2" value="42.24507015165421" />
+      <entry key="M5" value="47.13956667236072" />
+      <entry key="M10" value="54.27178651151877" />
+      <entry key="M15" value="60.98316153296527" />
+      <entry key="M30" value="75.49786244078031" />
+      <entry key="H1" value="89.24968810288026" />
+      <entry key="H2" value="99.10189975166647" />
+      <entry key="H4" value="105.09594846293919" />
+      <entry key="D1" value="110.77787917277813" />
+      <entry key="W1" value="111.8235361707613" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NG3HFShk0CFi8nZdrgbYZ1sEXC" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gradle.java-agent [:layers-tour:LayersTour.main()].executor": "Run",
+    "Gradle.java-agent [:layers-tour:lab.LayersTour.main()].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.go.application.removed.from.services": "true",
+    "RunOnceActivity.go.formatter.settings.were.checked": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/srv/null-pointer",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="lab" />
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.lab.LayersTour">
+    <configuration name="LayersTour" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="LayersTour" />
+      <module name="java-agent.layers-tour.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value=".*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="lab.LayersTour" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="lab.LayersTour" />
+      <module name="java-agent.layers-tour.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="lab.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.lab.LayersTour" />
+        <item itemvalue="Application.LayersTour" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b3339e5d-5177-47d5-929d-93312f6f86c6" name="Changes" comment="" />
+      <created>1796909997112</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796909997112</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <ignored-roots>
+      <path value="$PROJECT_DIR$" />
+    </ignored-roots>
+  </component>
+</project>
