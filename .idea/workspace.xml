@@ -4,7 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b3339e5d-5177-47d5-929d-93312f6f86c6" name="Changes" comment="" />
+    <list default="true" id="b3339e5d-5177-47d5-929d-93312f6f86c6" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/orders-api/src/main/java/org/example/ordersapi/OrderController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/orders-api/src/main/java/org/example/ordersapi/OrderItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/orders-api/src/main/java/org/example/ordersapi/OrderRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/orders-api/src/main/java/org/example/ordersapi/OrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/orders-api/src/main/java/org/example/ordersapi/OrderView.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/orders-api/src/main/java/org/example/ordersapi/SeedData.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/settings.gradle.kts" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -35,6 +47,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Interface" />
+        <option value="Record" />
         <option value="Class" />
       </list>
     </option>
@@ -44,68 +58,71 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.5530842454554599" />
-      <entry key="MS500" value="3.952128341703114" />
-      <entry key="S2" value="8.039650545083129" />
-      <entry key="S5" value="13.581058343562331" />
-      <entry key="S10" value="20.018598101982317" />
-      <entry key="S30" value="32.042638050332926" />
-      <entry key="S60" value="38.15336866336362" />
-      <entry key="M2" value="42.24526557675951" />
-      <entry key="M5" value="47.06264805894966" />
-      <entry key="M10" value="53.91959121590751" />
-      <entry key="M15" value="60.29821308532423" />
-      <entry key="M30" value="73.96071499296994" />
-      <entry key="H1" value="86.81220352623686" />
-      <entry key="H2" value="95.99186257809652" />
-      <entry key="H4" value="101.57226533002495" />
-      <entry key="D1" value="106.86202403632777" />
-      <entry key="W1" value="107.83567911260256" />
+      <entry key="MS100" value="1.351077163102361" />
+      <entry key="MS500" value="5.15513872199728" />
+      <entry key="S2" value="12.065756217341672" />
+      <entry key="S5" value="17.10421271422776" />
+      <entry key="S10" value="23.28953119676156" />
+      <entry key="S30" value="35.97460329230721" />
+      <entry key="S60" value="44.25172609312773" />
+      <entry key="M2" value="51.014266727195896" />
+      <entry key="M5" value="69.37660797208412" />
+      <entry key="M10" value="120.00201946260263" />
+      <entry key="M15" value="177.44825280369994" />
+      <entry key="M30" value="339.6167876628712" />
+      <entry key="H1" value="554.458460426954" />
+      <entry key="H2" value="750.4862550732785" />
+      <entry key="H4" value="887.8112169780022" />
+      <entry key="D1" value="1030.6714298077559" />
+      <entry key="W1" value="1058.2972702444627" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="4.430347740200528E-168" />
-      <entry key="S5" value="1.1443928249339016E-67" />
-      <entry key="S10" value="3.382887560847832E-34" />
-      <entry key="S30" value="6.967802854986848E-12" />
-      <entry key="S60" value="2.6396596103954154E-6" />
-      <entry key="M2" value="0.0016247450001893135" />
-      <entry key="M5" value="0.0787171132745452" />
-      <entry key="M10" value="0.35577668742430235" />
-      <entry key="M15" value="0.6898820940496234" />
-      <entry key="M30" value="1.5430277858440309" />
-      <entry key="H1" value="2.442242305073109" />
-      <entry key="H2" value="3.113094303411162" />
-      <entry key="H4" value="3.5254201511785697" />
-      <entry key="D1" value="3.916177577561866" />
-      <entry key="W1" value="3.987903985236922" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.0010584024271463E-153" />
+      <entry key="S10" value="4.5494297537127225E-77" />
+      <entry key="S30" value="6.839831951596517E-26" />
+      <entry key="S60" value="4.818269344803642E-13" />
+      <entry key="M2" value="1.4972766110004096E-6" />
+      <entry key="M5" value="0.01919373376784604" />
+      <entry key="M10" value="0.7409554847853324" />
+      <entry key="M15" value="2.8729437612037048" />
+      <entry key="M30" value="12.113708356507518" />
+      <entry key="H1" value="25.88670959317208" />
+      <entry key="H2" value="38.43873523977984" />
+      <entry key="H4" value="47.10396479216803" />
+      <entry key="D1" value="56.002026654916556" />
+      <entry key="W1" value="57.70970598635374" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.513366757043174" />
-      <entry key="MS500" value="3.9308778640823063" />
-      <entry key="S2" value="8.028459888626122" />
-      <entry key="S5" value="13.57342124364042" />
-      <entry key="S10" value="20.01262915440358" />
-      <entry key="S30" value="32.03829850598746" />
-      <entry key="S60" value="38.150386285277" />
-      <entry key="M2" value="42.24507015165421" />
-      <entry key="M5" value="47.13956667236072" />
-      <entry key="M10" value="54.27178651151877" />
-      <entry key="M15" value="60.98316153296527" />
-      <entry key="M30" value="75.49786244078031" />
-      <entry key="H1" value="89.24968810288026" />
-      <entry key="H2" value="99.10189975166647" />
-      <entry key="H4" value="105.09594846293919" />
-      <entry key="D1" value="110.77787917277813" />
-      <entry key="W1" value="111.8235361707613" />
+      <entry key="MS100" value="1.3285531363397995" />
+      <entry key="MS500" value="5.137758064848133" />
+      <entry key="S2" value="12.056020558271223" />
+      <entry key="S5" value="17.098422445886257" />
+      <entry key="S10" value="23.27974786682649" />
+      <entry key="S30" value="35.93361295596803" />
+      <entry key="S60" value="44.20790296405083" />
+      <entry key="M2" value="50.98175035108426" />
+      <entry key="M5" value="69.3777811860271" />
+      <entry key="M10" value="120.71912651250356" />
+      <entry key="M15" value="180.28387193583924" />
+      <entry key="M30" value="351.67433745187077" />
+      <entry key="H1" value="580.2924421335788" />
+      <entry key="H2" value="788.8879585890387" />
+      <entry key="H4" value="934.8930538047505" />
+      <entry key="D1" value="1086.6691554987794" />
+      <entry key="W1" value="1116.0063450570092" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NG3HFShk0CFi8nZdrgbYZ1sEXC" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -116,12 +133,16 @@
     "Gradle.java-agent [:layers-tour:lab.LayersTour.main()].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.go.application.removed.from.services": "true",
     "RunOnceActivity.go.formatter.settings.were.checked": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/srv/null-pointer",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
     "nodejs_package_manager_path": "npm",
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.0",
@@ -131,6 +152,9 @@
   }
 }]]></component>
   <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
     <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
       <recent name="lab" />
       <recent name="" />
@@ -159,6 +183,13 @@
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrdersApiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="java-agent.orders-api.main" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.ordersapi.OrdersApiApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
