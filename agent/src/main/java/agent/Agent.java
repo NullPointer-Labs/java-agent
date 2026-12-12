@@ -8,5 +8,9 @@ public class Agent {
         AgentArgs parsed = AgentArgs.parse(args);
         System.out.println("[agent] premain started, target=" + parsed.target());
         instrumentation.addTransformer(new DumpTransformer(parsed.target(), parsed.dumpDir()));
+        if (!parsed.patchMethod().isEmpty()) {
+            instrumentation.addTransformer(new PatchTransformer(parsed.target(), parsed.patchMethod(),
+                    parsed.patchOld(), parsed.patchNew(), parsed.dumpDir()));
+        }
     }
 }

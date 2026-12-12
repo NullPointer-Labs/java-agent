@@ -3,7 +3,7 @@ package agent;
 import java.util.HashMap;
 import java.util.Map;
 
-public record AgentArgs(String target, String dumpDir) {
+public record AgentArgs(String target, String dumpDir, String patchMethod, String patchOld, String patchNew) {
     public static AgentArgs parse(String raw) {
         Map<String, String> values = new HashMap<>();
         if (raw != null) {
@@ -16,6 +16,9 @@ public record AgentArgs(String target, String dumpDir) {
         }
         String target = values.getOrDefault("target", "");
         String dumpDir = values.getOrDefault("dump", "dump");
-        return new AgentArgs(target, dumpDir);
+        String patchMethod = values.getOrDefault("patchMethod", "");
+        String patchOld = values.getOrDefault("patchOld", "");
+        String patchNew = values.getOrDefault("patchNew", "");
+        return new AgentArgs(target, dumpDir, patchMethod, patchOld, patchNew);
     }
 }

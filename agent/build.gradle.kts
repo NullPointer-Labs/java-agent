@@ -8,9 +8,20 @@ java {
     }
 }
 
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation("org.ow2.asm:asm:9.11.1")
+}
+
 tasks.jar {
     archiveFileName = "agent.jar"
     manifest {
         attributes("Premain-Class" to "agent.Agent")
     }
+    from(configurations.runtimeClasspath.map { classpath -> classpath.map { zipTree(it) } })
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    exclude("module-info.class")
 }
