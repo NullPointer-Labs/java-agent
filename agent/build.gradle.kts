@@ -14,6 +14,7 @@ repositories {
 
 dependencies {
     implementation("org.ow2.asm:asm:9.11.1")
+    implementation("net.bytebuddy:byte-buddy:1.18.17")
 }
 
 tasks.jar {
