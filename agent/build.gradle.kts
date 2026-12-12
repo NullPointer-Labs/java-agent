@@ -15,6 +15,9 @@ repositories {
 dependencies {
     implementation("org.ow2.asm:asm:9.11.1")
     implementation("net.bytebuddy:byte-buddy:1.18.17")
+    compileOnly("org.apache.tomcat.embed:tomcat-embed-core:11.0.27") {
+        isTransitive = false
+    }
 }
 
 tasks.jar {
