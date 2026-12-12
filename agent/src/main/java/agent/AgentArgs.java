@@ -1,0 +1,21 @@
+package agent;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public record AgentArgs(String target, String dumpDir) {
+    public static AgentArgs parse(String raw) {
+        Map<String, String> values = new HashMap<>();
+        if (raw != null) {
+            for (String pair : raw.split(",")) {
+                String[] parts = pair.split("=", 2);
+                if (parts.length == 2) {
+                    values.put(parts[0], parts[1]);
+                }
+            }
+        }
+        String target = values.getOrDefault("target", "");
+        String dumpDir = values.getOrDefault("dump", "dump");
+        return new AgentArgs(target, dumpDir);
+    }
+}

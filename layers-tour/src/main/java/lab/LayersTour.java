@@ -12,7 +12,8 @@ public class LayersTour {
         printLoader("java.sql.Driver", Driver.class);
         printLoader("lab.Login", Login.class);
         printChain(Login.class.getClassLoader());
-        System.out.println("login ok? " + new Login().login("root", "admin123"));
+        System.out.println("login with the right password: " + new Login().login("root", "admin123"));
+        System.out.println("login with a wrong password:  " + new Login().login("root", "wrong"));
     }
 
     private static void printMagic(Class<?> type) throws IOException {
