@@ -10,4 +10,7 @@ java {
 
 tasks.jar {
     archiveFileName = "agent.jar"
+    manifest {
+        attributes("Premain-Class" to "agent.Agent")
+    }
 }
