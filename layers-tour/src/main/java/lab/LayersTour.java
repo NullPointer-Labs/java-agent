@@ -14,6 +14,7 @@ public class LayersTour {
         printChain(Login.class.getClassLoader());
         System.out.println("login with the right password: " + new Login().login("root", "admin123"));
         System.out.println("login with a wrong password:  " + new Login().login("root", "wrong"));
+        System.out.println("greet(): " + new Greeter().greet());
     }
 
     private static void printMagic(Class<?> type) throws IOException {
