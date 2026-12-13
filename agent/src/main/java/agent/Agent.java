@@ -24,5 +24,25 @@ public class Agent {
         if (parsed.mode().equals("queries")) {
             QueryCounterAgent.install(instrumentation, true);
         }
+        if (parsed.mode().equals("hotfix")) {
+            applyHotfix(instrumentation, parsed.dumpDir());
+        }
+    }
+
+    private static void applyHotfix(Instrumentation instrumentation, String dumpDir) {
+        String serviceName = HotfixTransformer.SERVICE.replace('/', '.');
+        for (Class<?> loaded : instrumentation.getAllLoadedClasses()) {
+            if (loaded.getName().equals(serviceName)) {
+                instrumentation.addTransformer(new HotfixTransformer(dumpDir), true);
+                try {
+                    instrumentation.retransformClasses(loaded);
+                    System.out.println("[agent] retransformed " + serviceName);
+                } catch (Exception e) {
+                    System.out.println("[agent] retransform failed: " + e);
+                }
+                return;
+            }
+        }
+        System.out.println("[agent] " + serviceName + " is not loaded yet");
     }
 }
