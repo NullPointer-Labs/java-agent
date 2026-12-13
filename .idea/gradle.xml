@@ -10,6 +10,7 @@
           <set>
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/agent" />
+            <option value="$PROJECT_DIR$/attach" />
             <option value="$PROJECT_DIR$/layers-tour" />
             <option value="$PROJECT_DIR$/orders-api" />
           </set>
