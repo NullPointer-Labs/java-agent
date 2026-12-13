@@ -24,6 +24,8 @@ tasks.jar {
     archiveFileName = "agent.jar"
     manifest {
         attributes("Premain-Class" to "agent.Agent")
+        attributes("Agent-Class" to "agent.Agent")
+        attributes("Can-Retransform-Classes" to "true")
     }
     from(configurations.runtimeClasspath.map { classpath -> classpath.map { zipTree(it) } })
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE

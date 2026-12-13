@@ -10,9 +10,15 @@ import static net.bytebuddy.matcher.ElementMatchers.*;
 
 public class QueryCounterAgent {
 
-    public static void install(Instrumentation instrumentation) {
-        new AgentBuilder.Default()
-                .with(AgentBuilder.Listener.StreamWriting.toSystemError().withErrorsOnly())
+    public static void install(Instrumentation instrumentation, boolean alreadyRunning) {
+        AgentBuilder agent = new AgentBuilder.Default()
+                .with(AgentBuilder.Listener.StreamWriting.toSystemError().withErrorsOnly());
+        if (alreadyRunning) {
+            agent = agent
+                    .disableClassFormatChanges()
+                    .with(AgentBuilder.RedefinitionStrategy.RETRANSFORMATION);
+        }
+        agent
                 .type(named("org.postgresql.jdbc.PgPreparedStatement"))
                 .transform((builder, type, loader, module, domain) -> builder.visit(statementAdvice()))
                 .type(named("jakarta.servlet.http.HttpServlet"))
