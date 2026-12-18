@@ -3,7 +3,7 @@
 Fixing an N+1 query in a running Spring Boot API without a restart, a redeploy or a changed source file,
 by attaching a Java agent to the live process with `java.lang.instrument`.
 
-Companion code for the Null Pointer video **Hacking the JVM | From 101 queries to 1** (YouTube, PT-BR).
+Companion code for the Null Pointer video **Hacking the JVM | From 101 queries to 1** (https://youtu.be/0_n8E7guwHk).
 
 ## The problem
 
